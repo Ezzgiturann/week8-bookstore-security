@@ -1,4 +1,4 @@
-# Week 8 — Security in the Age of AI: Scan, Inject, Triage
+# Week 7 (formerly Week 8) — Security in the Age of AI: Scan, Inject, Triage
 
 **Remediation agent:** Claude Code (CLI). **Scanners:** Semgrep 1.190.0 (`--config auto`
 plus two custom rules in `rules/`) and `pip-audit` for SCA. **LLM:** local Ollama
